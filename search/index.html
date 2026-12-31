@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Search · es0329</title><meta name="description" content="Search every learning."><link rel="canonical" href="https://es0329.com/search/"><link rel="alternate" type="application/rss+xml" title="es0329 learnings" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><meta property="og:type" content="website"><meta property="og:title" content="Search · es0329"><meta property="og:description" content="Search every learning."><meta property="og:url" content="https://es0329.com/search/"><meta property="og:image" content="https://es0329.com/og/default.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://es0329.com/og/default.png"><script>
+      const t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    </script><link rel="stylesheet" href="/_astro/Base.Bbz2utEm.css"></head><body><header class="site"><div class="wrap"><a class="brand" href="/">es0329</a><nav aria-label="Main"><a href="/learnings/">Learnings</a><a href="/tags/">Tags</a><a href="/search/" aria-current="page">Search</a><a href="/about/">About</a></nav><button class="theme" type="button" id="theme" aria-label="Switch between light and dark">Theme</button></div></header><main><div class="wrap"><h1>Search</h1><div id="search"></div><noscript><p>Search needs JavaScript.</p></noscript><link href="/pagefind/pagefind-ui.css" rel="stylesheet"><script src="/pagefind/pagefind-ui.js"></script><script>
+    // pagefind-ui.js exists only after a full build; in dev a note replaces the box.
+    if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+    else document.getElementById('search').textContent = 'Search is available in the built site.';
+  </script></div></main><footer class="site"><div class="wrap"><span>© es0329</span><a href="/rss.xml">RSS</a><a href="/sitemap-index.xml">Sitemap</a></div></footer><script>
+      document.getElementById('theme').addEventListener('click', () => {
+        const el = document.documentElement;
+        const dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        const next = dark ? 'light' : 'dark';
+        el.dataset.theme = next;
+        localStorage.setItem('theme', next);
+      });
+    </script></body></html>

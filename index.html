@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>es0329 · learnings</title><meta name="description" content="Short, plain-language notes on things learned the useful way."><link rel="canonical" href="https://es0329.com/"><link rel="alternate" type="application/rss+xml" title="es0329 learnings" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><meta property="og:type" content="website"><meta property="og:title" content="es0329 · learnings"><meta property="og:description" content="Short, plain-language notes on things learned the useful way."><meta property="og:url" content="https://es0329.com/"><meta property="og:image" content="https://es0329.com/og/default.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://es0329.com/og/default.png"><script>
+      const t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    </script><link rel="stylesheet" href="/_astro/Base.Bbz2utEm.css"></head><body><header class="site"><div class="wrap"><a class="brand" href="/">es0329</a><nav aria-label="Main"><a href="/learnings/">Learnings</a><a href="/tags/">Tags</a><a href="/search/">Search</a><a href="/about/">About</a></nav><button class="theme" type="button" id="theme" aria-label="Switch between light and dark">Theme</button></div></header><main><div class="wrap"><h1>Learnings</h1><p class="lede">A place to share what I learn: one lesson at a time, said plainly, with what to do instead.</p><h2>Latest</h2><p class="empty">Nothing here yet. The first learnings are on their way.</p><p><a href="/learnings/">All learnings</a> · <a href="/about/">About</a> · <a href="/rss.xml">RSS</a></p></div></main><footer class="site"><div class="wrap"><span>© es0329</span><a href="/rss.xml">RSS</a><a href="/sitemap-index.xml">Sitemap</a></div></footer><script>
+      document.getElementById('theme').addEventListener('click', () => {
+        const el = document.documentElement;
+        const dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        const next = dark ? 'light' : 'dark';
+        el.dataset.theme = next;
+        localStorage.setItem('theme', next);
+      });
+    </script></body></html>

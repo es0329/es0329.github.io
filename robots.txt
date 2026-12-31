@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://es0329.com/sitemap-index.xml
